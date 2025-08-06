@@ -1,3 +1,4 @@
+
 # 🛍️ VIRA - Virtual Intelligent Retail Assistant
 
 **VIRA** is an AI-powered smart shopping assistant that enhances the online retail experience through voice and image-based product discovery, 3D previews, and personalized combination suggestions. Users can interact with the chatbot to explore products, visualize outfit combinations on a 3D mannequin, and proceed to checkout — all within a single, seamless interface.
@@ -135,3 +136,7 @@ All rights reserved. Do not distribute or reuse without team permission.
 ## 📬 Contact
 
 For questions or collaboration, feel free to reach out to any team member via GitHub.
+=======
+# VIRA
+Virtual Intelligent Retail Assistant (VIRA) is a smart shopping chatbot that helps users discover and combine products interactively with voice and image search, 3D previews, and personalized shopping experiences.
+
