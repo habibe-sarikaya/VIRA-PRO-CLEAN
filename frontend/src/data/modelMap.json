@@ -1,0 +1,44 @@
+[
+  {
+    "keyword": "Jordan",
+    "modelPath": "/models/air_jordan.glb",
+    "scale": [0.29, 0.3, 0.37],
+    "position": [0, -48, -0.9]
+  },
+  {
+    "keyword": "beyaz",
+    "modelPath": "/models/skirt_9.glb",
+    "scale": [0.05, 0.06, 0.055],
+    "position": [0, -79, -2.8]
+  },
+  {
+    "keyword": "bluz",
+    "modelPath": "/models/crop.glb",
+    "scale": [3.4, 3, 3.8],
+    "position": [0, -55, 0.3]
+  },
+  {
+    "keyword": "beyaz pantolon",
+    "modelPath": "/models/beyaz_pant.glb",
+    "scale": [0.3, 0.3, 0.3],
+    "position": [0, -1.6, 0]
+  },
+  {
+    "keyword": "siyah",
+    "modelPath": "/models/ds.glb",
+    "scale": [0.045, 0.038, 0.06],
+    "position": [0, -49.5, 1.2]
+  },
+  {
+    "keyword": "çizgili tişört",
+    "modelPath": "/models/cizgili_tişört.glb",
+    "scale": [3.4, 3, 3.8],
+    "position": [0, -55, 0.3]
+  },
+  {
+    "keyword": "prada",
+    "modelPath": "/models/prada_canta.glb",
+    "scale": [28, 28, 25],
+    "position": [15, -8, 3]
+  }
+]
